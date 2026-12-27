@@ -5,7 +5,7 @@ window.COVA = {
   owncast: "https://covaserver.tail1df77e.ts.net",
   // Adreça del panell de gestió al servidor (on es posa la contrasenya). Només funciona amb Tailscale.
   // Si el repositori de GitHub és públic, millor deixar-ho buit i entrar al panell directament.
-  panel: "",
+  panel: "http://100.116.138.64:8091",
   // Fitxer amb què sona, la graella i el compte enrere. El publica el servidor (pot ser una adreça completa;
   // en aquest cas el servidor ha d'enviar la capçalera Access-Control-Allow-Origin).
   data: "https://covaserver.tail1df77e.ts.net/data.json",
