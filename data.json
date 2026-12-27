@@ -1,0 +1,12 @@
+{
+  "_nota": "Exemple de format. El servidor sobreescriu aquest fitxer. Totes les hores en format ISO amb zona horària.",
+  "updated": "2026-12-27T23:00:00+01:00",
+  "now": {"title": "Kuadra 2020 #1", "artist": "Kuadra", "collective": "Kuadra", "start": "2026-12-27T22:30:00+01:00", "end": "2026-12-28T00:00:00+01:00", "links": [{"label": "Instagram", "url": ""}]},
+  "next": {"title": "Barna Grime a l'Apolo", "artist": "Barna Grime", "collective": "Barna Grime", "start": "2026-12-28T00:00:00+01:00"},
+  "today": [
+    {"start": "2026-12-27T21:00:00+01:00", "end": "2026-12-27T22:30:00+01:00", "title": "Barna Grime a l'Apolo", "artist": "Barna Grime"},
+    {"start": "2026-12-27T22:30:00+01:00", "end": "2026-12-28T00:00:00+01:00", "title": "Kuadra 2020 #1", "artist": "Kuadra"},
+    {"start": "2026-12-28T00:00:00+01:00", "end": "2026-12-28T01:30:00+01:00", "title": "Barna Grime a l'Apolo", "artist": "Barna Grime"}
+  ],
+  "countdown": {"title": "Proper event a la Cova", "date": ""}
+}

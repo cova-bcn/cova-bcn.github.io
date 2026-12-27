@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Àrea d'administradors · Cova Ràdio</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c0c0c;--panel:#161616;--ink:#f2efe9;--mute:#a39f98;--red:#ff3b2f}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;padding:20px}
+.box{background:var(--panel);padding:36px;border-radius:10px;max-width:440px;width:100%}
+h1{font-size:32px;line-height:1.05;letter-spacing:-.03em;margin:0 0 12px}
+p{color:var(--mute)}
+a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;background:var(--red);color:#0c0c0c;font-weight:800;text-decoration:none}
+a{color:var(--ink)}
+a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="box">
+  <img src="logo.svg" alt="COVA" style="height:32px;display:block;margin-bottom:24px">
+  <h1>Àrea d'administradors</h1>
+  <p id="msg">El panell de gestió encara no està connectat.</p>
+  <p>Només s'hi pot entrar des d'un ordinador o mòbil de l'equip que tingui Tailscale connectat.</p>
+  <p><a id="go" class="btn" href="#" hidden>Entra al panell</a></p>
+  <p><a href="index.html">Torna a la ràdio</a></p>
+</div>
+<script src="config.js"></script>
+<script>
+{
+  // La contrasenya la comprova el panell del servidor, no aquesta pàgina:
+  // una web estàtica no pot guardar contrasenyes de forma segura.
+  const p = (window.COVA || {}).panel;
+  if (p) {
+    document.getElementById('msg').textContent = "Entraràs al panell del servidor, on et demanarà la contrasenya.";
+    const a = document.getElementById('go');
+    a.href = p; a.hidden = false;
+    location.replace(p);
+  }
+}
+</script>
+</body>
+</html>
